@@ -6,7 +6,7 @@
  
 ## 🚀 About Me
 
- 💡 **Innovative Full Stack Developer(MERN)** 
+ 💡 **Full-Stack Developer building custom business management systems, SaaS products, and multi-branch restaurant solutions.** 
 I build **scalable web apps** that blend performance with elegance.  
 Currently learning **AWS** for production-ready deployments and enhance user experiences.   
 💼 “Open to Job opportunities & Freelance work.” 
@@ -16,6 +16,9 @@ Currently learning **AWS** for production-ready deployments and enhance user exp
 ### 🔹 Featured Projects
 1. | **E-commerce Platform** | React, Node.js, Express, MongoDB, Stripe|  [Ecamp Store](https://ecamp.vercel.app)
 2. | **AI Generated Thubnails/Video** | React, Node.js, Express, MongoDB, Clerk, Typescript, Sentry, Stripe|  [ AdVizi](https://advizi.vercel.app)
+3. | **Multi Branch Restaurent Management system with staff Management, Payroll, Attendence Auto Detect Salary, Reports 
+[Dinora(MultiBranchSystem)] (https://dinora-one.vercel.app)
+   
    
 ## 📬 Contact Info
 
