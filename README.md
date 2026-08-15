@@ -16,11 +16,7 @@ Currently learning **AWS** for production-ready deployments and enhance user exp
 ### 🔹 Featured Projects
 1. | **E-commerce Platform** | React, Node.js, Express, MongoDB, Stripe|  [Ecamp Store](https://ecamp.vercel.app)
 2. | **AI Generated Thubnails/Video** | React, Node.js, Express, MongoDB, Clerk, Typescript, Sentry, Stripe|  [ AdVizi](https://advizi.vercel.app)
-3. | **Multi Branch Restaurent Management system with staff Management, Payroll, Attendence Auto Detect Salary, Reports 
-[ Dinora(MultiBranchSystem)](https://dinora-one.vercel.app)
-   
-   
-## 📬 Contact Info
+3. | **Multi Branch Restaurent Management system with staff Management, Payroll, Attendence Auto Detect Salary, Reports**  [ Dinora(MultiBranchSystem)](https://dinora-one.vercel.app)
 
 💼 **LinkedIn:** [linkedin.com/in/Ahmad8818](https://linkedin.com/in/muhammad-ahmad-a06553382)  
 📧 **Email:** [ahmad8818510@gmail.com](mailto:ahamd8818510@gmail.com)  
