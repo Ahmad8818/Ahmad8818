@@ -42,8 +42,8 @@ payments and usage tracking.
 ## GitHub at a glance
 
 <p>
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Ahmad8818&show_icons=true&count_private=true" alt="Muhammad Ahmad's GitHub stats" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmad8818&layout=compact" alt="Most used languages" />
+  <img height="160" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=Ahmad8818&show_icons=true&count_private=true" alt="Muhammad Ahmad's GitHub stats" />
+  <img height="160" src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=Ahmad8818&layout=compact" alt="Most used languages" />
 </p>
 <p>
   <img src="https://streak-stats.demolab.com?user=Ahmad8818" alt="GitHub contribution streak" />
