@@ -39,6 +39,16 @@ payments and usage tracking.
 - **Integrations:** Stripe, Cloudinary, Gemini API, Clerk, Firebase Auth
 - **Tools:** Git, GitHub, Vercel, Postman, Jest, Sentry, Zod, Socket.io
 
+## GitHub at a glance
+
+<p>
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Ahmad8818&show_icons=true&count_private=true" alt="Muhammad Ahmad's GitHub stats" />
+  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Ahmad8818&layout=compact" alt="Most used languages" />
+</p>
+<p>
+  <img src="https://streak-stats.demolab.com?user=Ahmad8818" alt="GitHub contribution streak" />
+</p>
+
 ## Get in touch
 
 - Portfolio: https://dev-forge-sigma-tawny.vercel.app
