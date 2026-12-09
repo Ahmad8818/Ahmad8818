@@ -3,7 +3,7 @@
 **Full-Stack MERN Developer** — I build multi-branch business systems, SaaS products and e-commerce platforms.
 **Open to remote full-stack roles** · Faisalabad, Pakistan
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://dev-forge-sigma-tawny.vercel.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://mahmad-stack.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-ahmad-tech)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mahmadstack@gmail.com)
 
@@ -34,7 +34,7 @@ Also in production use: **Stripe** (payments), **Clerk** (auth & billing), **Clo
 
 | Project | What it is | Stack | Links |
 |---|---|---|---|
-| **College Management System** | Multi-branch college platform — 6 portals (Admin, Branch Manager, Teacher, Front Desk, Student, Parent), live Zoom classes with webhook-driven automatic attendance, tenant-isolated branches, fees with installments and full audit logs | React TS, Express, MongoDB, Redis, Zoom API | [Case study](https://dev-forge-sigma-tawny.vercel.app/doc/design-multi-branch-college-management-system-mern) |
+| **College Management System** | Multi-branch college platform — 6 portals (Admin, Branch Manager, Teacher, Front Desk, Student, Parent), live Zoom classes with webhook-driven automatic attendance, tenant-isolated branches, fees with installments and full audit logs | React TS, Express, MongoDB, Redis, Zoom API | [Case study](https://mahmad-stack.vercel.app/doc/design-multi-branch-college-management-system-mern) |
 | **Dinora** | Multi-branch restaurant system where stock audits itself — recipes deduct inventory when an order is delivered and paid, unexplained shrinkage triggers fraud alerts, attendance generates payroll | React TS, Express, MongoDB, Stripe | [Live](https://dinora-one.vercel.app) · [Code](https://github.com/Ahmad8818/Resturent-web) |
 | **Advizi AI** | Credit-based AI thumbnail, ad and video generator — atomic credit deductions, automatic refunds when generation fails | React, Gemini API, Clerk, Stripe | [Live](https://advizi.vercel.app) · [Code](https://github.com/Ahmad8818/advizi-ai-thumbnail-generator) |
 | **Dreamora** | E-commerce built twice: a Next.js + Prisma clothing store and a MERN home-textile monorepo with a 3D storefront | Next.js, Prisma, MongoDB, Clerk, Three.js | [Live](https://dreamora-collection.vercel.app) · [Code — Next.js](https://github.com/Ahmad8818/nextjs-ecommerce-main) · [Code — MERN](https://github.com/Ahmad8818/Dreamora-Collections) |
@@ -42,6 +42,6 @@ Also in production use: **Stripe** (payments), **Clerk** (auth & billing), **Clo
 
 ## Get in touch
 
-- Portfolio: https://dev-forge-sigma-tawny.vercel.app
+- Portfolio: https://mahmad-stack.vercel.app
 - LinkedIn: https://www.linkedin.com/in/muhammad-ahmad-tech
 - Email: mahmadstack@gmail.com
